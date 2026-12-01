@@ -1,0 +1,435 @@
+{
+  "schema": "public",
+  "columns": [
+    {
+      "table_name": "album",
+      "column_name": "album_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "album",
+      "column_name": "title",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "album",
+      "column_name": "artist_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "artist",
+      "column_name": "artist_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "artist",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "customer_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "first_name",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "last_name",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "company",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "address",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "city",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "state",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "country",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "postal_code",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "phone",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "fax",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "customer",
+      "column_name": "support_rep_id",
+      "data_type": "integer",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "employee_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "last_name",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "first_name",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "title",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "reports_to",
+      "data_type": "integer",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "birth_date",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "hire_date",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "address",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "city",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "state",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "country",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "postal_code",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "phone",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "fax",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "employee",
+      "column_name": "email",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "genre",
+      "column_name": "genre_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "genre",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "invoice_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "customer_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "invoice_date",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "billing_address",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "billing_city",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "billing_state",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "billing_country",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "billing_postal_code",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "invoice",
+      "column_name": "total",
+      "data_type": "numeric",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice_line",
+      "column_name": "invoice_line_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice_line",
+      "column_name": "invoice_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice_line",
+      "column_name": "track_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice_line",
+      "column_name": "unit_price",
+      "data_type": "numeric",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "invoice_line",
+      "column_name": "quantity",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "media_type",
+      "column_name": "media_type_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "media_type",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "playlist",
+      "column_name": "playlist_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "playlist",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "playlist_track",
+      "column_name": "playlist_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "playlist_track",
+      "column_name": "track_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "track",
+      "column_name": "track_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "track",
+      "column_name": "name",
+      "data_type": "character varying",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "track",
+      "column_name": "album_id",
+      "data_type": "integer",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "track",
+      "column_name": "media_type_id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "track",
+      "column_name": "genre_id",
+      "data_type": "integer",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "track",
+      "column_name": "composer",
+      "data_type": "character varying",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "track",
+      "column_name": "milliseconds",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "track",
+      "column_name": "bytes",
+      "data_type": "integer",
+      "is_nullable": "YES"
+    },
+    {
+      "table_name": "track",
+      "column_name": "unit_price",
+      "data_type": "numeric",
+      "is_nullable": "NO"
+    }
+  ],
+  "foreign_keys": [
+    {
+      "table_name": "album",
+      "definition": "FOREIGN KEY (artist_id) REFERENCES artist(artist_id)"
+    },
+    {
+      "table_name": "customer",
+      "definition": "FOREIGN KEY (support_rep_id) REFERENCES employee(employee_id)"
+    },
+    {
+      "table_name": "employee",
+      "definition": "FOREIGN KEY (reports_to) REFERENCES employee(employee_id)"
+    },
+    {
+      "table_name": "invoice",
+      "definition": "FOREIGN KEY (customer_id) REFERENCES customer(customer_id)"
+    },
+    {
+      "table_name": "invoice_line",
+      "definition": "FOREIGN KEY (invoice_id) REFERENCES invoice(invoice_id)"
+    },
+    {
+      "table_name": "invoice_line",
+      "definition": "FOREIGN KEY (track_id) REFERENCES track(track_id)"
+    },
+    {
+      "table_name": "playlist_track",
+      "definition": "FOREIGN KEY (playlist_id) REFERENCES playlist(playlist_id)"
+    },
+    {
+      "table_name": "playlist_track",
+      "definition": "FOREIGN KEY (track_id) REFERENCES track(track_id)"
+    },
+    {
+      "table_name": "track",
+      "definition": "FOREIGN KEY (album_id) REFERENCES album(album_id)"
+    },
+    {
+      "table_name": "track",
+      "definition": "FOREIGN KEY (genre_id) REFERENCES genre(genre_id)"
+    },
+    {
+      "table_name": "track",
+      "definition": "FOREIGN KEY (media_type_id) REFERENCES media_type(media_type_id)"
+    }
+  ]
+}
