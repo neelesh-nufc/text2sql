@@ -1,2 +1,5 @@
 
 /.env
+
+/.schema-index/
+__pycache__/

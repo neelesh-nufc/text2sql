@@ -9,13 +9,13 @@ def normalize(label):
     return " ".join(label.casefold().replace("_", " ").replace(".", " ").split())
 
 
-def find_field_candidates(field_label, catalog):
+def find_field_candidates(field_label, catalog, *, text_only=True):
     label = normalize(field_label)
     aliases = FIELD_ALIASES.get(label)
     candidates = {}
 
     for row in catalog["columns"]:
-        if row["data_type"] not in TEXT_TYPES:
+        if text_only and row["data_type"] not in TEXT_TYPES:
             continue
 
         table = row["table_name"]

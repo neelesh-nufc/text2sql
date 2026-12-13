@@ -8,6 +8,10 @@ class SQLDraft(BaseModel):
 
 
 def generate_sql(model, index, question, intent, state):
+    if "filters" in state and "sql" in state:
+        if state.get("result", {}).get("status") in {"ok", "no_matches"}:
+            return state["sql"], state["params"]
+        raise ValueError("Finish the current analytics request before inspecting its query.")
     match = state.get("value_match") or {}
     if match.get("status") != "resolved":
         raise ValueError("Confirm the filter before generating SQL.")

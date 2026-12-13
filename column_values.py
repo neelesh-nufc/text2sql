@@ -31,5 +31,5 @@ def resolve_text_value(conn, catalog, table, column, raw_value):
         term, sorted({value.casefold() for value in values}), n = 3, cutoff=0.5
     )
 
-    suggested = [value for value in values if value.casefold() in choices]
+    suggested = exact or [value for choice in choices for value in values if value.casefold() == choice]
     return {"status": "needs_confirmation", "choices": suggested}
